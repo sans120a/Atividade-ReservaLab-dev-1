@@ -17,7 +17,7 @@ python manage.py migrate
 python manage.py loaddata laboratorios
 python manage.py runserver
 ```
-## Dentro do frontend rode os comandos no terminal (de preferencia diferente do primeiro):
+## Dentro do frontend rode os comandos no terminal:
 
 ```shell
 # instale as dependencias
