@@ -1,0 +1,10 @@
+[
+    {"model": "reservas.laboratorio", "pk": 1, "fields": {
+        "nome": "Lab 101 - Programação", "bloco": "A", "capacidade": 20}},
+    {"model": "reservas.laboratorio", "pk": 2, "fields": {
+        "nome": "Lab 102 - Redes", "bloco": "A", "capacidade": 20}},
+    {"model": "reservas.laboratorio", "pk": 3, "fields": {
+        "nome": "Lab 201 - Robótica", "bloco": "B", "capacidade": 30}},
+    {"model": "reservas.laboratorio", "pk": 4, "fields": {
+        "nome": "Lab 202 - Letras", "bloco": "B", "capacidade": 30}}
+]
